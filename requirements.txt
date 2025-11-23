@@ -1,0 +1,9 @@
+discord.py
+python-dotenv
+wikipedia
+duckduckgo-search
+PyNaCl
+pytz
+transformers
+torch
+openai
